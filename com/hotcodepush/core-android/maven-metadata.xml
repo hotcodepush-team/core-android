@@ -3,8 +3,8 @@
   <groupId>com.hotcodepush</groupId>
   <artifactId>core-android</artifactId>
   <versioning>
-    <latest>1d5126e299243a8640910859949fbbdcbd7ea5d8</latest>
-    <release>1d5126e299243a8640910859949fbbdcbd7ea5d8</release>
+    <latest>ff3a1d1db23cf0812f5ee57267a25e7727ff658c</latest>
+    <release>ff3a1d1db23cf0812f5ee57267a25e7727ff658c</release>
     <versions>
       <version>31be61880906c762ff8e61cf6bd038187f9dcc51</version>
       <version>afcec3ad7ac6d55fa223c788aa2e57fe8fa4df0b</version>
@@ -70,7 +70,8 @@
       <version>d035453d7927100b7064351c01f88f9d6327b489</version>
       <version>edf8f80f8cfd3074c892ee068612c735d0bbaefd</version>
       <version>1d5126e299243a8640910859949fbbdcbd7ea5d8</version>
+      <version>ff3a1d1db23cf0812f5ee57267a25e7727ff658c</version>
     </versions>
-    <lastUpdated>20261109075820</lastUpdated>
+    <lastUpdated>20270101163856</lastUpdated>
   </versioning>
 </metadata>
